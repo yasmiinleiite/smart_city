@@ -1,0 +1,28 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --roxo-escuro: #007A90;     
+  --roxo-medio:  #0097b2;   
+  --roxo-claro:  #EBF7F6;
+  --texto-claro: #ffffff;     
+  --texto-escuro: #001646;   
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--roxo-claro);
+  color: var(--texto-escuro);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
