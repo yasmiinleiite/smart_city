@@ -19,7 +19,7 @@ export default function Sensores() {
     try {
       const response = await api.get("/sensores"); 
       const data = response.data;
-
+      console.log(data);
       // Se for array direto → usa
       // Se vier paginado → usa results
       setDados(Array.isArray(data) ? data : data.results || []);
@@ -30,7 +30,7 @@ export default function Sensores() {
       setLoading(false);
     }
   };
-
+  
   return (
     <div className={style.painel}>
 
@@ -45,7 +45,12 @@ export default function Sensores() {
         <div className={style.cardsContainer}>
           {dados.map((item, index) => (
             <div className={style.card} key={index}>
-              <h2 className={style.sensor}>Sensor {item.sensor}</h2>
+              <h2 className={style.sensor}>Sensor </h2>
+
+              <p>
+                <strong>Sensor:</strong>{" "}
+                <span className={style.colorSpan}>{item.sensor}</span>
+              </p>
 
               <p>
                 <strong>Tipo:</strong>{" "}
@@ -69,7 +74,7 @@ export default function Sensores() {
 
               <p>
                 <strong>Status:</strong>{" "}
-                <span className={style.colorSpan2}>{item.status}</span>
+                <span className={style.colorSpan2}>{item.status.toString()}</span>
               </p>
 
               <p>

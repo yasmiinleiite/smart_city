@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import Rodape from "../Componentes/Rodape";
 import api from "../services/api";
 import style from "./Ambientes.module.css";
+import "../../src/index.css";
+
 
 export default function Ambientes() {
   // Debug da autenticação
