@@ -20,8 +20,6 @@ export default function Sensores() {
       const response = await api.get("/sensores"); 
       const data = response.data;
       console.log(data);
-      // Se for array direto → usa
-      // Se vier paginado → usa results
       setDados(Array.isArray(data) ? data : data.results || []);
     } catch (err) {
       console.error(err);

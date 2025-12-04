@@ -4,14 +4,8 @@
   font-family: Arial, sans-serif;
   padding: 20px;
   min-height: 100vh;
- 
 }
 
-  /* --roxo-escuro: #007A90;     
-  --roxo-medio:  #0097b2;   
-  --roxo-claro:  #EBF7F6;
-  --texto-claro: #ffffff;     
-  --texto-escuro: #001646;    */
 
  
 .btn {
@@ -25,7 +19,6 @@
   color: var(--texto-claro);
   cursor: pointer;
   transition: 0.3s ease;
- 
 }
  
 .btn:hover {
@@ -36,7 +29,6 @@
   color: #d21111;
   margin: 10px 0;
   text-align: center;
- 
 }
  
 .cardsContainer {
@@ -44,7 +36,6 @@
   flex-wrap: wrap;
   gap: 15px;
   justify-content: center;
- 
 }
  
 .card {
@@ -60,7 +51,6 @@
  
 .card:hover {
   transform: translateY(-10px);
- 
 }
  
 footer {
@@ -68,18 +58,15 @@ footer {
   margin-left: -30px;
   margin-right: -30px;
   margin-bottom: 20px;
- 
 }
  
 .sensor {
   font-size: 23px;
   text-align: center;
- 
 }
  
 .colorSpan {
   color: white;
- 
 }
  
  
@@ -90,7 +77,6 @@ footer {
   margin-top: auto;
   width: 100%;
   color: #0E0E0E;
- 
 }
  
 .back:hover {
@@ -101,13 +87,11 @@ footer {
   button {
     margin-top: 80px;
     padding: 12px 28px;
- 
   }
  
   .card {
     width: 90%;
     margin-bottom: 15px;
- 
   }
 }
  
@@ -115,11 +99,9 @@ footer {
   button {
     margin-top: 60px;
     width: 80%;
- 
   }
  
   .painel {
     padding: 10px;
- 
   }
 }

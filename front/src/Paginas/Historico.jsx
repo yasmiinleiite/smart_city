@@ -18,8 +18,6 @@ export default function historico() {
       const response = await api.get("/historico"); 
       const data = response.data;
 
-      // Se for array direto → usa
-      // Se vier paginado → usa results
       setDados(Array.isArray(data) ? data : data.results || []);
     } catch (err) {
       console.error(err);
@@ -43,7 +41,12 @@ export default function historico() {
         <div className={style.cardsContainer}>
           {dados.map((item, index) => (
             <div className={style.card} key={index}>
-              <h2 className={style.sensor}>Sensor {item.sensor}</h2>
+              <h2 className={style.sensor}>Historico </h2>
+
+              <p>
+                <strong>Sensor:</strong>{" "}
+                <span className={style.colorSpan}>{item.sensor}</span>
+              </p>
 
               <p>
                 <strong>Valor:</strong>{" "}

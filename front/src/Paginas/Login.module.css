@@ -1,11 +1,9 @@
-
 .container {
     height: 78vh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 20px;
-
 }
 
 .formulario {

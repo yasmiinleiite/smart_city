@@ -18,8 +18,6 @@ export default function responsaveis() {
       const response = await api.get("/responsaveis");
       const data = response.data;
 
-      // Se for array direto → usa
-      // Se vier paginado → usa results
       setDados(Array.isArray(data) ? data : data.results || []);
     } catch (err) {
       console.error(err);

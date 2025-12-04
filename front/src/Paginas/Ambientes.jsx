@@ -7,7 +7,6 @@ import "../../src/index.css";
 
 
 export default function Ambientes() {
-  // Debug da autenticação
   useEffect(() => {
     console.log("Verificando autenticação...");
     console.log("Access Token:", localStorage.getItem("access"));
@@ -33,8 +32,6 @@ export default function Ambientes() {
       const response = await api.get("/ambientes"); 
       const data = response.data;
 
-      // Se for array direto → usa
-      // Se vier paginado → usa results
       setDados(Array.isArray(data) ? data : data.results || []);
     } catch (err) {
       console.error(err);
@@ -83,7 +80,6 @@ export default function Ambientes() {
           </Link>
         </div>
       </main>
-
       <Rodape />
     </div>
   );

@@ -31,7 +31,6 @@ export function Login() {
     resolver: zodResolver(schemaLogin),
   });
 
-  // 🔥 ALTERAÇÃO: função de login chamando o backend
   async function enviarDados(data) {
     try {
       const response = await api.post("/token/", {
@@ -41,7 +40,6 @@ export function Login() {
 
       const { access, refresh } = response.data;
 
-      // salvar tokens
       localStorage.setItem("access", access);
       localStorage.setItem("refresh", refresh);
 
